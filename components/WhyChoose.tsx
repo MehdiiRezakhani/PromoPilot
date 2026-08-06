@@ -12,7 +12,7 @@ const reasons = [
   {
     icon: Users,
     title: "Built for Commercial Teams",
-    description: "Designed for Revenue Growth, Trade Marketing, Sales, and Commercial Excellence teams—not data scientists."
+    description: "Designed for Revenue Growth, Trade Marketing, Sales, and Commercial Excellence teams not data scientists."
   },
   {
     icon: Plug,

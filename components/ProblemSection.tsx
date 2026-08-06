@@ -24,7 +24,7 @@ export default function ProblemSection() {
 
           <div className="text-left bg-accent/30 border border-accent rounded-2xl p-8 md:p-12">
             <p className="text-lg text-gray-300 leading-relaxed mb-6">
-              Every campaign changes sales—but not every sales increase creates business value.
+              Every campaign changes sales but not every sales increase creates business value.
             </p>
             <p className="text-lg text-gray-300 leading-relaxed mb-6">
               Without understanding what would have happened anyway, commercial teams risk 

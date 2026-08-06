@@ -7,7 +7,6 @@ import HowItWorks from "@/components/HowItWorks";
 import Features from "@/components/Features";
 import WhyChoose from "@/components/WhyChoose";
 import DemoSection from "@/components/DemoSection";
-import CTASection from "@/components/CTASection";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 
@@ -23,7 +22,6 @@ export default function Home() {
       <Features />
       <WhyChoose />
       <DemoSection />
-      <CTASection />
       <FAQ />
       <Footer />
     </main>

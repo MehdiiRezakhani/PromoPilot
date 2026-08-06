@@ -6,7 +6,7 @@ import { MessageSquare, CheckCircle2 } from "lucide-react";
 const questions = [
   "Did this promotion create real incremental sales?",
   "What sales would have happened without the campaign?",
-  "Which products gained new demand—and which simply stole sales from each other?",
+  "Which products gained new demand and which simply stole sales from each other?",
   "Was the campaign actually profitable?",
   "Which promotion delivered the highest return?",
   "What should we run next?"

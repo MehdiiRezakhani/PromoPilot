@@ -7,7 +7,7 @@ const features = [
   {
     icon: TrendingUp,
     title: "Incremental Sales Intelligence",
-    description: "Measure the sales generated because of a promotion—not merely during it."
+    description: "Measure the sales generated because of a promotion not merely during it."
   },
   {
     icon: BarChart3,
@@ -37,7 +37,7 @@ const features = [
   {
     icon: MessageCircle,
     title: "AI Commercial Copilot",
-    description: "Ask questions and receive explainable answers supported by data—not black-box predictions."
+    description: "Ask questions and receive explainable answers supported by data not black-box predictions."
   }
 ];
 

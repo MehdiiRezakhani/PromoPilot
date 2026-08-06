@@ -28,7 +28,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 px-4 py-2 bg-accent/50 rounded-full border border-primary/20 mb-8"
           >
             <Sparkles className="w-4 h-4 text-primary" />
-            <span className="text-sm text-gray-300">AI-Powered Revenue Growth</span>
+            <span className="text-sm text-gray-300">AI Revenue Growth Copilot</span>
           </motion.div>
 
           <motion.h1 
@@ -44,20 +44,11 @@ export default function Hero() {
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-xl md:text-2xl text-gray-400 mb-6 max-w-3xl mx-auto"
-          >
-            The AI Revenue Growth Copilot for FMCG Companies
-          </motion.p>
-
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
             className="text-lg text-gray-300 mb-10 max-w-4xl mx-auto leading-relaxed"
           >
             PromoPilot helps commercial teams measure the true impact of every promotion using AI-powered causal analytics. 
-            Discover incremental sales, uncover hidden profit drivers, detect cannibalization, and receive actionable recommendations—all from your existing sales and ERP data.
+            Discover incremental sales, uncover hidden profit drivers, detect cannibalization, and receive actionable recommendations all from your existing sales and ERP data.
           </motion.p>
 
           <motion.div
